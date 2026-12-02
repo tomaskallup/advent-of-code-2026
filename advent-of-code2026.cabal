@@ -20,6 +20,7 @@ executable advent-of-code2026
     main-is:          Main.hs
     other-modules:
       Day1
+      Day2
     -- other-extensions:
     build-depends:    
       base ^>=4.21.0.0,

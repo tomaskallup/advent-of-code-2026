@@ -29,5 +29,4 @@ part2 :: Bool -> IO ()
 part2 example = do
   content <- getInput example 2
   let result = solve (lines content) True
-  print (sort (group (sort (lines content))))
   putStrLn ("Part 2: " ++ show result)
